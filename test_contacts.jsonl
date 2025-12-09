@@ -1,0 +1,100 @@
+{"vendor_name": "VendorA", "name": "John Smith", "mail": "john.smith@acmecorp.com", "PhoneNo": "+1 (614) 555-1234", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Sarah Johnson", "mail": "sjohnson@techstart.io", "PhoneNo": "+1-512-555-9876", "Country": "USA"}
+{"vendor_name": "VendorA", "name": "Michael Chen", "mail": "mchen@gmail.com", "PhoneNo": "1.408.555.4321", "Country": "United States"}
+{"vendor_name": "VendorA", "name": "Emily Rodriguez", "mail": "emily.r@enterprise-solutions.com", "PhoneNo": "(305) 555-8765", "Country": "US"}
+{"vendor_name": "VendorA", "name": "David Wilson", "mail": "dwilson@yahoo.com", "PhoneNo": "+1 720 555 2468", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Jessica Martinez", "mail": "jmartinez@cloudservices.net", "PhoneNo": "650-555-1357", "Country": "USA"}
+{"vendor_name": "VendorA", "name": "Robert Taylor", "mail": "rtaylor@hotmail.com", "PhoneNo": "+1 (415) 555-7890", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Amanda Brown", "mail": "amanda.brown@fintech-innovations.com", "PhoneNo": "212.555.3456", "Country": "United States"}
+{"vendor_name": "VendorA", "name": "Christopher Lee", "mail": "clee@outlook.com", "PhoneNo": "(503) 555-9012", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Michelle Garcia", "mail": "mgarcia@dataanalytics.co", "PhoneNo": "+1-858-555-6543", "Country": "USA"}
+{"vendor_name": "VendorA", "name": "James Anderson", "mail": "james.a@gmail.com", "PhoneNo": "617.555.8901", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Lisa Thompson", "mail": "lthompson@marketing-pro.com", "PhoneNo": "+1 (404) 555-2345", "Country": "United States"}
+{"vendor_name": "VendorA", "name": "Daniel White", "mail": "dwhite@yahoo.com", "PhoneNo": "303-555-6789", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Jennifer Harris", "mail": "jennifer.harris@consulting-group.biz", "PhoneNo": "+1 206 555 4567", "Country": "USA"}
+{"vendor_name": "VendorA", "name": "Matthew Clark", "mail": "mclark@aol.com", "PhoneNo": "(512) 555-8901", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Ashley Lewis", "mail": "alewis@software-solutions.io", "PhoneNo": "408.555.2345", "Country": "United States"}
+{"vendor_name": "VendorA", "name": "Andrew Robinson", "mail": "arobinson@gmail.com", "PhoneNo": "+1-949-555-6789", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Stephanie Walker", "mail": "swalker@business-systems.com", "PhoneNo": "(818) 555-1234", "Country": "USA"}
+{"vendor_name": "VendorA", "name": "Brian Young", "mail": "byoung@hotmail.com", "PhoneNo": "714-555-5678", "Country": "US"}
+{"vendor_name": "VendorA", "name": "Nicole King", "mail": "nicole.king@enterprise-tech.com", "PhoneNo": "+1 (858) 555-9012", "Country": "United States"}
+{"vendor_name": "VendorB", "first_name": "Jane", "last_name": "Doe", "emailAddress": "jane.doe@example.org", "phone": "0044 20 7946 0958", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "Oliver", "last_name": "Smith", "emailAddress": "o.smith@britishcorp.co.uk", "phone": "+44 161 555 1234", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Emma", "last_name": "Watson", "emailAddress": "ewatson@gmail.com", "phone": "0044-121-555-5678", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "George", "last_name": "Taylor", "emailAddress": "george.t@londontech.com", "phone": "020 7123 4567", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Sophie", "last_name": "Brown", "emailAddress": "sbrown@yahoo.co.uk", "phone": "+44 113 555 8901", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "William", "last_name": "Davies", "emailAddress": "w.davies@consulting-uk.com", "phone": "0044 117 555 2345", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Charlotte", "last_name": "Evans", "emailAddress": "cevans@outlook.com", "phone": "+44-151-555-6789", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "Harry", "last_name": "Wilson", "emailAddress": "harry.wilson@finance-group.co.uk", "phone": "0044 131 555 3456", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Amelia", "last_name": "Thomas", "emailAddress": "athomas@gmail.com", "phone": "020 8555 7890", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "Jack", "last_name": "Roberts", "emailAddress": "j.roberts@marketing-solutions.com", "phone": "+44 29 555 1234", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Isabella", "last_name": "Johnson", "emailAddress": "ijohnson@hotmail.co.uk", "phone": "0044-141-555-5678", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "Thomas", "last_name": "White", "emailAddress": "thomas.white@techstartup.co.uk", "phone": "+44 114 555 9012", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Olivia", "last_name": "Harris", "emailAddress": "oharris@yahoo.com", "phone": "0044 191 555 3456", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "James", "last_name": "Clark", "emailAddress": "james.c@business-services.co.uk", "phone": "020 7555 6789", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Mia", "last_name": "Lewis", "emailAddress": "mlewis@gmail.com", "phone": "+44-121-555-2345", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "Henry", "last_name": "Walker", "emailAddress": "h.walker@software-uk.com", "phone": "0044 113 555 7890", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Poppy", "last_name": "Hall", "emailAddress": "phall@outlook.com", "phone": "+44 117 555 4567", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "Noah", "last_name": "Allen", "emailAddress": "noah.allen@analytics-co.uk", "phone": "020 8555 1234", "country_name": "UK"}
+{"vendor_name": "VendorB", "first_name": "Ava", "last_name": "Young", "emailAddress": "ayoung@hotmail.com", "phone": "0044-151-555-8901", "country_name": "United Kingdom"}
+{"vendor_name": "VendorB", "first_name": "Oscar", "last_name": "King", "emailAddress": "o.king@enterprise-uk.com", "phone": "+44 161 555 5678", "country_name": "UK"}
+{"vendor_name": "VendorC", "fullName": "Pierre Dubois", "contact_email": "pierre.dubois@entreprise-fr.fr", "telephone": "+33 1 42 55 12 34", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Marie Laurent", "contact_email": "mlaurent@gmail.com", "telephone": "0033 4 91 55 56 78", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Jean Martin", "contact_email": "j.martin@societe-paris.com", "telephone": "+33-5-61-55-90-12", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Sophie Bernard", "contact_email": "sbernard@yahoo.fr", "telephone": "0033 2 40 55 34 56", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Luc Petit", "contact_email": "luc.p@tech-solutions.fr", "telephone": "+33 3 88 55 78 90", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Camille Rousseau", "contact_email": "crousseau@outlook.fr", "telephone": "01 45 55 23 45", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Antoine Moreau", "contact_email": "antoine.moreau@consulting-fr.com", "telephone": "+33-4-78-55-67-89", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Julie Simon", "contact_email": "jsimon@gmail.com", "telephone": "0033 1 48 55 01 23", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Nicolas Lefevre", "contact_email": "n.lefevre@business-group.fr", "telephone": "+33 5 56 55 45 67", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Isabelle Roux", "contact_email": "iroux@hotmail.fr", "telephone": "04 92 55 89 01", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Thomas Fournier", "contact_email": "thomas.fournier@marketing-fr.com", "telephone": "+33-2-51-55-34-56", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Emma Girard", "contact_email": "egirard@yahoo.com", "telephone": "0033 3 89 55 78 90", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Alexandre Bonnet", "contact_email": "a.bonnet@software-paris.fr", "telephone": "+33 1 42 55 12 34", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Chloe Blanc", "contact_email": "cblanc@gmail.com", "telephone": "01 49 55 56 78", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Julien Mercier", "contact_email": "julien.m@finance-solutions.com", "telephone": "+33-4-91-55-90-12", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Laura Vincent", "contact_email": "lvincent@outlook.fr", "telephone": "0033 5 62 55 34 56", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Maxime Garnier", "contact_email": "m.garnier@enterprise-fr.fr", "telephone": "+33 2 40 55 78 90", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Sarah Faure", "contact_email": "sfaure@hotmail.com", "telephone": "03 88 55 23 45", "nation": "FR"}
+{"vendor_name": "VendorC", "fullName": "Hugo Dupont", "contact_email": "hugo.dupont@tech-startup.fr", "telephone": "+33-1-45-55-67-89", "nation": "France"}
+{"vendor_name": "VendorC", "fullName": "Lea Roussel", "contact_email": "lroussel@gmail.com", "telephone": "0033 4 78 55 01 23", "nation": "FR"}
+{"vendor_name": "VendorD", "customer_name": "Hans Mueller", "email_addr": "hans.mueller@deutsche-firma.de", "mobile": "+49 30 5551234", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Anna Schmidt", "email_addr": "aschmidt@gmail.com", "mobile": "0049-89-5555678", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Klaus Weber", "email_addr": "k.weber@tech-berlin.com", "mobile": "+49 40 5559012", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Petra Fischer", "email_addr": "pfischer@yahoo.de", "mobile": "030 5553456", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Wolfgang Becker", "email_addr": "wolfgang.b@consulting-gmbh.de", "mobile": "+49-69-5557890", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Sabine Hoffmann", "email_addr": "shoffmann@outlook.de", "mobile": "0049 221 5552345", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Jurgen Koch", "email_addr": "j.koch@software-solutions.de", "mobile": "+49 711 5556789", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Gisela Schulz", "email_addr": "gschulz@gmail.com", "mobile": "089 5551234", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Dieter Schroeder", "email_addr": "dieter.schroeder@business-de.com", "mobile": "+49-511-5555678", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Ingrid Wagner", "email_addr": "iwagner@hotmail.de", "mobile": "0049 201 5559012", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Helmut Krause", "email_addr": "h.krause@marketing-group.de", "mobile": "+49 341 5553456", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Monika Zimmermann", "email_addr": "mzimmermann@yahoo.com", "mobile": "030 5557890", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Ralf Braun", "email_addr": "ralf.braun@enterprise-solutions.de", "mobile": "+49-40-5552345", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Christa Lange", "email_addr": "clange@gmail.com", "mobile": "0049 69 5556789", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Manfred Wolf", "email_addr": "m.wolf@finance-gmbh.com", "mobile": "+49 221 5551234", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Helga Schneider", "email_addr": "hschneider@outlook.de", "mobile": "711 5555678", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Gunther Hartmann", "email_addr": "gunther.h@tech-startup.de", "mobile": "+49-89-5559012", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Erika Neumann", "email_addr": "eneumann@hotmail.com", "mobile": "0049 511 5553456", "country_code": "Germany"}
+{"vendor_name": "VendorD", "customer_name": "Franz Bauer", "email_addr": "f.bauer@consulting-berlin.de", "mobile": "+49 201 5557890", "country_code": "DE"}
+{"vendor_name": "VendorD", "customer_name": "Brigitte Meyer", "email_addr": "bmeyer@gmail.com", "mobile": "030 5552345", "country_code": "Germany"}
+{"vendor_name": "VendorE", "firstName": "Yuki", "surname": "Tanaka", "e_mail": "yuki.tanaka@tokyo-corp.co.jp", "phoneNumber": "+81-3-5555-1234", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Hiroshi", "surname": "Yamamoto", "e_mail": "hyamamoto@gmail.com", "phoneNumber": "03-5555-5678", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Sakura", "surname": "Suzuki", "e_mail": "s.suzuki@osaka-tech.jp", "phoneNumber": "+81 6 5555 9012", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Takeshi", "surname": "Watanabe", "e_mail": "twatanabe@yahoo.co.jp", "phoneNumber": "06-5555-3456", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Aiko", "surname": "Ito", "e_mail": "aiko.ito@consulting-japan.com", "phoneNumber": "+81-45-5555-7890", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Kenji", "surname": "Nakamura", "e_mail": "knakamura@outlook.jp", "phoneNumber": "03-5555-2345", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Yumi", "surname": "Kobayashi", "e_mail": "y.kobayashi@software-tokyo.jp", "phoneNumber": "+81 3 5555 6789", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Masaru", "surname": "Kato", "e_mail": "mkato@gmail.com", "phoneNumber": "06-5555-1234", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Emi", "surname": "Yoshida", "e_mail": "emi.yoshida@business-jp.com", "phoneNumber": "+81-92-5555-5678", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Taro", "surname": "Yamada", "e_mail": "tyamada@hotmail.com", "phoneNumber": "03-5555-9012", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Naomi", "surname": "Sato", "e_mail": "n.sato@marketing-osaka.jp", "phoneNumber": "+81 6 5555 3456", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Shinji", "surname": "Takahashi", "e_mail": "stakahashi@yahoo.jp", "phoneNumber": "045-5555-7890", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Mika", "surname": "Matsumoto", "e_mail": "mika.matsumoto@enterprise-japan.co.jp", "phoneNumber": "+81-3-5555-2345", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Daichi", "surname": "Inoue", "e_mail": "dinoue@gmail.com", "phoneNumber": "06-5555-6789", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Ayumi", "surname": "Kimura", "e_mail": "a.kimura@finance-tokyo.com", "phoneNumber": "+81 92 5555 1234", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Ryo", "surname": "Hayashi", "e_mail": "rhayashi@outlook.jp", "phoneNumber": "03-5555-5678", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Haruka", "surname": "Saito", "e_mail": "haruka.saito@tech-startup.jp", "phoneNumber": "+81-6-5555-9012", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Kazuki", "surname": "Fujita", "e_mail": "kfujita@hotmail.com", "phoneNumber": "045-5555-3456", "countryOfOrigin": "JP"}
+{"vendor_name": "VendorE", "firstName": "Rei", "surname": "Maeda", "e_mail": "r.maeda@consulting-osaka.jp", "phoneNumber": "+81 3 5555 7890", "countryOfOrigin": "Japan"}
+{"vendor_name": "VendorE", "firstName": "Shunsuke", "surname": "Ogawa", "e_mail": "sogawa@gmail.com", "phoneNumber": "06-5555-2345", "countryOfOrigin": "JP"}
